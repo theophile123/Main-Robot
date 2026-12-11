@@ -21,6 +21,8 @@ Je publie les grandes avancer de la main avec les problèmes rencontrer et les s
   <img src="image-main/v6B.jpeg" alt="V6B" width="45%" />
 </p>
 
+https://github.com/user-attachments/assets/690a7349-9126-417d-a08b-d106544c0951
+
 ---
 
 ### V5
@@ -30,6 +32,8 @@ Je publie les grandes avancer de la main avec les problèmes rencontrer et les s
 <p align="center">
   <img src="image-main/v5.jpeg" alt="V5" width="45%" />
 </p>
+
+https://github.com/user-attachments/assets/df406dcc-4b32-4e69-9d63-ca4f905acf98
 
 ---
 
@@ -45,12 +49,14 @@ Je publie les grandes avancer de la main avec les problèmes rencontrer et les s
 ---
 
 ### V3
-- Description : bouger le doigt avec 2 servos en base.
+- Description : bouger le doigt avec 2 servos en base d'articulation.
 - Problèmes rencontrés (avant) : Le doigt ne bouger avec un seul degré de liberté, c'est à dire qu'il pouvait descendre et monter mais pas faire gauche droite en même temps.
 - Solution apportée : Articulation avec 2 servos pour bouger dans toutes les directions.
 <p align="center">
   <img src="image-main/v3.jpeg" alt="V3" width="45%" />
 </p>
+
+https://github.com/user-attachments/assets/8a337962-afd4-4589-82a3-876c8d1aa32f
 
 ---
 
@@ -61,3 +67,6 @@ Je publie les grandes avancer de la main avec les problèmes rencontrer et les s
 <p align="center">
   <img src="image-main/v2.jpeg" alt="V2" width="45%" />
 </p>
+
+https://github.com/user-attachments/assets/8a337962-afd4-4589-82a3-876c8d1aa32f
+
