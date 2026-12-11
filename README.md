@@ -8,14 +8,14 @@ Je construis une main articulée imprimé en 3D. Je designe les pièces sur Fusi
 ---
 
 ### Visite du projet
-Je publie les grandes avancer de la main avec les problèmes rencontrer et les solutions trouvées.
+Je publie les grandes avancées de la main avec les problèmes rencontrés et les solutions trouvées.
 
 ## Journal d'avancement
 
 ### V6
 - Description : Agrandissement de la main pour accueillir 5 doits (15 servos) 
 - Problèmes rencontrés (avant) : Pas assez de courant et d'intensité pour faire fonctionner plusieurs servos en même temps.
-- Solution apportée : Ajout d'un petit générateur de laboratoire et d'un PCA pour tout les servos.
+- Solution apportée : Ajout d'un petit générateur de laboratoire et d'un PCA9685 pour tout les servos.
 <p align="center">
   <img src="image-main/v6.jpeg" alt="V6" width="45%" />
   <img src="image-main/v6B.jpeg" alt="V6B" width="45%" />
